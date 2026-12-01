@@ -1,3 +1,3 @@
-# Fusilli
+# FUSILLI
 
 Dane o makaronie
